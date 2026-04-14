@@ -7,14 +7,15 @@ package org.example;
 
 public class helloapp {
 
-    public static void main(String[] args) {
+        public static void main(String[] args) {
+            String name;
 
-        // Check if user provided a name
-        if (args.length > 0) {
-            String name = args[0];
+            if (args.length > 0) {
+                name = args[0];
+            } else {
+                name = "World";
+            }
+
             System.out.println("Hello, " + name + "!");
-        } else {
-            System.out.println("Hello, Guest!");
         }
     }
-}
