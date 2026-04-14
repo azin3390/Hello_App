@@ -7,15 +7,14 @@ package org.example;
 
 public class helloapp {
 
-        public static void main(String[] args) {
-            String names;
+    public static void main(String[] args) {
 
-            if (args.length > 0) {
-                names = String.join(", ", args);
-            } else {
-                names = "World";
+        if (args.length == 0) {
+            System.out.println("Hello, World!");
+        } else {
+            for (String name : args) {
+                System.out.println("Hello, " + name + "!");
             }
-
-            System.out.println("Hello, " + names + "!");
         }
+    }
     }
